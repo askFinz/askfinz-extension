@@ -50,7 +50,7 @@ The extension makes the same check each time it starts a model, so if you fix a 
 
 ## Related
 
-- [AI browser extension for Chrome, Edge, Firefox](https://askfinz.com/extension)
+- [AI browser extension for Chrome, Edge, Brave](https://askfinz.com/extension)
 
 ---
 

@@ -1,6 +1,6 @@
-# AI browser extension for Chrome, Edge, Firefox
+# AI browser extension for Chrome, Edge, Brave
 
-askFinz, wherever you read — a side panel for Chrome, Edge and every Chromium browser, Firefox and Safari that reads your page, answers questions about it, and keeps what you save.
+askFinz, wherever you read — a side panel for Chrome, Edge, Brave and other Chromium browsers that reads your page, answers questions about it, and keeps what you save.
 
 **Canonical page:** [https://askfinz.com/extension](https://askfinz.com/extension)
 
@@ -34,7 +34,7 @@ Email hello@askfinz.com and we'll send you an install link while the store listi
 
 ### Which browsers does it support?
 
-Chrome, Edge and every other Chromium-based browser, plus Firefox and Safari. It is built on Manifest V3, the current extension platform. The on-device AI models need a browser that can reach your graphics processor, which Chromium browsers do today; everywhere else the extension answers with askFinz's cloud models and tells you so.
+Chrome, Edge, Brave and other Chromium browsers. There is no Firefox or Safari version. It is built on Manifest V3, the current extension platform. The on-device AI models need a browser that can reach your graphics processor; where it cannot, the extension answers with askFinz's cloud models and tells you so.
 
 ### Do the models really run on my own machine?
 
